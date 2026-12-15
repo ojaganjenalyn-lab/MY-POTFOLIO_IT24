@@ -1,12 +1,17 @@
-
-
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | My Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="">
 </head>
 
 <body>
@@ -14,21 +19,21 @@
     <!-- Navigation Bar -->
     <header>
         <nav>
-            <h2 class="logo">MyPortfolio</h2>
+            <h2 class="logo">My Portfolio</h2>
 
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                 <li><a href="skills.html">Skills</a></li>
                 <li><a href="projects.html">Projects</a></li>
+                <li><a href="goals.html">Goals</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- Contact Section -->
-    <section id="contact">
-
+     <section id="contact">
         <h2>Contact Me</h2>
 
         <p>
@@ -39,12 +44,16 @@
 
         <!-- Contact Information -->
         <div class="contact-info">
-
             <h3>Contact Information</h3>
 
             <p>
                 <strong>Email:</strong>
                 ojaganjenalyn@gmail.com
+            </p>
+
+            <p>
+                <strong>Contact Number:</strong>
+                <a href="tel:+639639253576">0963 925 3576</a>
             </p>
 
             <p>
@@ -56,28 +65,38 @@
                 <strong>Location:</strong>
                 Zone 6, Alae, San Isidro
             </p>
+        </div>
 
+        <!-- Location Map -->
+        <div class="map-section">
+            <h3>My Location Map</h3>
+
+            <p>
+                These are some important places around my area.
+                Click a place in the list or a pin on the map.
+            </p>
+
+            <div class="map-layout">
+                <div id="map"></div>
+                <ul id="place-list" class="place-list"></ul>
+            </div>
         </div>
 
         <!-- Social Media -->
         <div class="social-media">
-
             <h3>Connect With Me</h3>
 
             <p>
-                You can reach me through my email
-                or find me on Facebook.
+                You can reach me through my email,
+                call or text me, or find me on Facebook.
             </p>
 
-            <a href="mailto:ojaganjenalyn@gmail.com">
-                Send an Email
-            </a>
-
+            <a href="mailto:ojaganjenalyn@gmail.com">Send an Email</a>
+            <a href="tel:+639639253576">Call Me</a>
         </div>
 
         <!-- Message Section -->
         <div class="message-section">
-
             <h3>Send Me a Message</h3>
 
             <form action="mailto:ojaganjenalyn@gmail.com"
@@ -85,31 +104,118 @@
                   enctype="text/plain">
 
                 <label for="name">Your Name:</label>
-                <input type="text" id="name"
-                       name="Name" placeholder="Enter your name" required>
+                <input type="text" id="name" name="Name"
+                       placeholder="Enter your name" required>
 
                 <label for="email">Your Email:</label>
-                <input type="email" id="email"
-                       name="Email" placeholder="Enter your email" required>
+                <input type="email" id="email" name="Email"
+                       placeholder="Enter your email" required>
 
                 <label for="message">Your Message:</label>
-                <textarea id="message" name="Message"
-                          rows="5" placeholder="Write your message here..."
+                <textarea id="message" name="Message" rows="5"
+                          placeholder="Write your message here..."
                           required></textarea>
 
                 <button type="submit">Send Message</button>
-
-            </form>
-
-        </div>
-
+             </form>
+         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
+        <p>&copy; 2026 Jenalyn L. Ojagan | My Portfolio</p>
         <p>All Rights Reserved.</p>
     </footer>
 
+    <!-- Leaflet Map JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+
+    <script>
+        // ===== SETTINGS =====
+        // Set to true while you find the real coordinates:
+        // click anywhere on the map to see its latitude and longitude.
+        // Set back to false when you are done.
+        const HELPER_MODE = true;
+
+        // ===== PLACES =====
+        // NOTE: these coordinates are PLACEHOLDERS. Replace them with the real ones.
+        const locations = [
+            { name: "Home",           lat: 8.4000, lng: 124.8500 },
+            { name: "Jollibee",       lat: 8.4020, lng: 124.8520 },
+            { name: "Church",         lat: 8.4010, lng: 124.8480 },
+            { name: "NBSC",           lat: 8.3990, lng: 124.8540 },
+            { name: "Police Station", lat: 8.3980, lng: 124.8490 },
+            { name: "Fire Station",   lat: 8.4030, lng: 124.8510 },
+            { name: "Barangay Hall",  lat: 8.4005, lng: 124.8465 },
+            { name: "Municipal Hall", lat: 8.4040, lng: 124.8470 },
+            { name: "San Isidro",     lat: 8.3970, lng: 124.8515 },
+            { name: "Colix",          lat: 8.4015, lng: 124.8550 }
+        ];
+
+        // ===== MAP =====
+        const map = L.map("map");
+
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            maxZoom: 19,
+            attribution: "&copy; OpenStreetMap contributors"
+        }).addTo(map);
+
+        const list = document.getElementById("place-list");
+        const markers = [];
+
+        // Numbered pin icon
+        function makePin(number) {
+            return L.divIcon({
+                className: "pin-wrapper",
+                html: '<div class="pin"><span>' + number + "</span></div>",
+                iconSize: [30, 30],
+                iconAnchor: [15, 36],
+                popupAnchor: [0, -34]
+            });
+        }
+
+        // Add a pin and a list item for each place
+        locations.forEach(function (place, index) {
+            const number = index + 1;
+
+            const marker = L.marker([place.lat, place.lng], { icon: makePin(number) })
+                .addTo(map)
+                .bindPopup("<strong>" + number + ". " + place.name + "</strong>");
+
+            markers.push(marker);
+
+            const item = document.createElement("li");
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = number + ". " + place.name;
+
+            button.addEventListener("click", function () {
+                map.flyTo([place.lat, place.lng], 17);
+                marker.openPopup();
+            });
+
+            item.appendChild(button);
+            list.appendChild(item);
+        });
+
+        // Zoom so all pins fit on the screen
+        map.fitBounds(L.featureGroup(markers).getBounds().pad(0.2));
+
+        // ===== HELPER: click the map to get coordinates =====
+        if (HELPER_MODE) {
+            map.on("click", function (e) {
+                const lat = e.latlng.lat.toFixed(5);
+                const lng = e.latlng.lng.toFixed(5);
+                L.popup()
+                    .setLatLng(e.latlng)
+                    .setContent("lat: " + lat + ", lng: " + lng)
+                    .openOn(map);
+            });
+        }
+    </script>
+
 </body>
-</html>
+
+ </html>
