@@ -1,5 +1,6 @@
-
-/* GENERAL DESIGN */
+/* =========================================
+   GENERAL DESIGN
+   ========================================= */
 * {
     margin: 0;
     padding: 0;
@@ -13,15 +14,35 @@ body {
     color: #333;
 }
 
-/* HEADER AND NAVIGATION */
+section {
+    padding: 80px 10%;
+    min-height: 65vh;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #8054b8;
+    margin-bottom: 30px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   HEADER AND NAVIGATION
+   ========================================= */
 header {
     background: #ffffff;
     padding: 20px 8%;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
     position: sticky;
     top: 0;
     z-index: 100;
- }
+}
 
 nav {
     display: flex;
@@ -52,14 +73,34 @@ nav ul li a:hover {
     color: #9565d5;
 }
 
-/* HOME SECTION */
+/* =========================================
+   BUTTONS
+   ========================================= */
+.btn {
+    display: inline-block;
+    background: #8054b8;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5d398c;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   HOME SECTION
+   ========================================= */
 .home {
     min-height: 85vh;
     display: flex;
     justify-content: space-around;
     align-items: center;
     padding: 50px 8%;
-     gap: 40px;
+    gap: 40px;
 }
 
 .home-content h3 {
@@ -82,52 +123,19 @@ nav ul li a:hover {
     margin: 15px 0 25px;
     font-size: 17px;
 }
- 
-.btn {
-    display: inline-block;
-    background: #8054b8;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 30px;
-    text-decoration: none;
-     transition: 0.3s;
-}
 
-.btn:hover {
-    background: #5d398c;
-    transform: translateY(-3px);
-}
-
-/* PROFILE IMAGE */
 .home-image img {
     width: 280px;
     height: 280px;
     object-fit: cover;
     border-radius: 50%;
     border: 7px solid #d9c4f5;
-    box-shadow: 0 5px 20px rgba(128,84,184,0.2);
+    box-shadow: 0 5px 20px rgba(128, 84, 184, 0.2);
 }
 
-/* GENERAL SECTIONS */
-section {
-    padding: 80px 10%;
-    min-height: 65vh;
-}
-
-section h2 {
-    text-align: center;
-    font-size: 32px;
-    color: #8054b8;
-    margin-bottom: 30px;
-}
-
-section p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-/* ABOUT SECTION */
+/* =========================================
+   ABOUT SECTION
+   ========================================= */
 #about {
     background: #ffffff;
     text-align: center;
@@ -149,7 +157,9 @@ section p {
     line-height: 2;
 }
 
-/* SKILLS AND PROJECT CARDS */
+/* =========================================
+   SKILLS AND GOALS CARDS
+   ========================================= */
 .cards {
     display: flex;
     justify-content: center;
@@ -165,14 +175,14 @@ section p {
     width: 250px;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
     border-bottom: 4px solid #a77cda;
     transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(128,84,184,0.15);
+    box-shadow: 0 8px 20px rgba(128, 84, 184, 0.15);
 }
 
 .card h3 {
@@ -184,7 +194,32 @@ section p {
     font-size: 15px;
 }
 
-/* CONTACT SECTION */
+/* =========================================
+   PROJECTS SECTION
+   ========================================= */
+.projects {
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.projects h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.projects p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.projects .btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* =========================================
+   CONTACT SECTION
+   ========================================= */
 #contact {
     background: #ffffff;
     text-align: center;
@@ -198,67 +233,6 @@ section p {
     border-radius: 10px;
 }
 
-/* FOOTER */
-footer {
-    background: #4b326d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-footer p {
-    font-size: 14px;
-}
-
-/* RESPONSIVE DESIGN */
-@media (max-width: 768px) {
-
-    header {
-        padding: 15px 5%;
-    }
-
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .home {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding: 50px 5%;
-    }
-
-    .home-content h1 {
-        font-size: 32px;
-    }
-
-    .home-image img {
-        width: 220px;
-        height: 220px;
-    }
-
-    section {
-        padding: 50px 6%;
-    }
-
-    .cards {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .card {
-        width: 100%;
-        max-width: 350px;
-    }
-}
-
-/* Contact Form */
 .contact-info,
 .social-media,
 .message-section {
@@ -268,6 +242,13 @@ footer p {
     max-width: 650px;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.social-media a {
+    color: #8054b8;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 8px;
 }
 
 .message-section form {
@@ -297,30 +278,9 @@ footer p {
     background: #603b91;
 }
 
-.social-media a {
-    color: #8054b8;
-    text-decoration: none;
-    font-weight: bold;
-}
-.projects {
-    text-align: center;
-    padding: 50px 10%;
-}
-
-.projects h2 {
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-.projects p {
-    margin-bottom: 20px;
-    line-height: 1.6;
-}
-
-.projects .btn {
-    display: inline-block;
-    text-decoration: none;
-}
+/* =========================================
+   MAP PAGE
+   ========================================= */
 .map-section {
     margin: 30px 0;
 }
@@ -391,4 +351,72 @@ footer p {
     font-size: 13px;
     font-weight: bold;
     transform: rotate(45deg);
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    background: #4b326d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN (keep this last)
+   ========================================= */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #map {
+        height: 350px;
+    }
 }
