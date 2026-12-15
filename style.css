@@ -1,4 +1,21 @@
 /* =========================================
+   COLORS  (change the look of the whole site here)
+   ========================================= */
+:root {
+    --bg:          #0b0b10;   /* page background (black) */
+    --bg-alt:      #120e1a;   /* alternate sections */
+    --surface:     #1a1426;   /* cards, boxes */
+    --surface-2:   #241a35;   /* highlighted boxes */
+    --border:      #3a2a57;
+    --text:        #e9e2f5;
+    --text-muted:  #b9aed0;
+    --purple:      #9d4edd;   /* main purple */
+    --purple-soft: #c08bf5;   /* headings, links */
+    --purple-dark: #6a2fb0;   /* hover */
+    --glow:        rgba(157, 78, 221, 0.35);
+}
+
+/* =========================================
    GENERAL DESIGN
    ========================================= */
 * {
@@ -10,8 +27,8 @@
 }
 
 body {
-    background: #f8f5ff;
-    color: #333;
+    background: var(--bg);
+    color: var(--text);
 }
 
 section {
@@ -22,7 +39,7 @@ section {
 section h2 {
     text-align: center;
     font-size: 32px;
-    color: #8054b8;
+    color: var(--purple-soft);
     margin-bottom: 30px;
 }
 
@@ -36,12 +53,13 @@ section p {
    HEADER AND NAVIGATION
    ========================================= */
 header {
-    background: #ffffff;
+    background: #000;
     padding: 20px 8%;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    border-bottom: 1px solid var(--purple);
+    box-shadow: 0 2px 15px var(--glow);
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 1000;
 }
 
 nav {
@@ -51,7 +69,7 @@ nav {
 }
 
 .logo {
-    color: #8054b8;
+    color: var(--purple-soft);
     font-size: 26px;
     font-weight: bold;
 }
@@ -64,13 +82,13 @@ nav ul {
 
 nav ul li a {
     text-decoration: none;
-    color: #444;
+    color: var(--text);
     font-weight: 600;
     transition: 0.3s;
 }
 
 nav ul li a:hover {
-    color: #9565d5;
+    color: var(--purple-soft);
 }
 
 /* =========================================
@@ -78,17 +96,19 @@ nav ul li a:hover {
    ========================================= */
 .btn {
     display: inline-block;
-    background: #8054b8;
-    color: white;
+    background: var(--purple);
+    color: #fff;
     padding: 12px 25px;
+    margin: 5px;
     border-radius: 30px;
     text-decoration: none;
     transition: 0.3s;
 }
 
 .btn:hover {
-    background: #5d398c;
+    background: var(--purple-dark);
     transform: translateY(-3px);
+    box-shadow: 0 6px 18px var(--glow);
 }
 
 /* =========================================
@@ -101,27 +121,29 @@ nav ul li a:hover {
     align-items: center;
     padding: 50px 8%;
     gap: 40px;
+    background: radial-gradient(circle at 70% 40%, #1d1230 0%, var(--bg) 60%);
 }
 
 .home-content h3 {
     font-size: 25px;
-    color: #8054b8;
+    color: var(--purple-soft);
 }
 
 .home-content h1 {
     font-size: 45px;
-    color: #4b326d;
+    color: #fff;
     margin: 10px 0;
 }
 
 .home-content h2 {
     font-size: 28px;
-    color: #9565d5;
+    color: var(--purple);
 }
 
 .home-content p {
     margin: 15px 0 25px;
     font-size: 17px;
+    color: var(--text-muted);
 }
 
 .home-image img {
@@ -129,15 +151,15 @@ nav ul li a:hover {
     height: 280px;
     object-fit: cover;
     border-radius: 50%;
-    border: 7px solid #d9c4f5;
-    box-shadow: 0 5px 20px rgba(128, 84, 184, 0.2);
+    border: 7px solid var(--purple);
+    box-shadow: 0 0 30px var(--glow);
 }
 
 /* =========================================
    ABOUT SECTION
    ========================================= */
 #about {
-    background: #ffffff;
+    background: var(--bg-alt);
     text-align: center;
 }
 
@@ -147,7 +169,7 @@ nav ul li a:hover {
 }
 
 #about h3 {
-    color: #8054b8;
+    color: var(--purple-soft);
     margin: 25px 0 15px;
 }
 
@@ -170,28 +192,35 @@ nav ul li a:hover {
 }
 
 .card {
-    background: white;
+    background: var(--surface);
     padding: 30px 25px;
     width: 250px;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    border-bottom: 4px solid #a77cda;
+    border: 1px solid var(--border);
+    border-bottom: 4px solid var(--purple);
     transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(128, 84, 184, 0.15);
+    box-shadow: 0 8px 25px var(--glow);
 }
 
 .card h3 {
-    color: #8054b8;
+    color: var(--purple-soft);
     margin-bottom: 12px;
 }
 
 .card p {
     font-size: 15px;
+    color: var(--text-muted);
+}
+
+#skills > h3 {
+    text-align: center;
+    color: var(--purple-soft);
+    margin-top: 30px;
 }
 
 /* =========================================
@@ -212,16 +241,25 @@ nav ul li a:hover {
     line-height: 1.6;
 }
 
-.projects .btn {
-    display: inline-block;
-    text-decoration: none;
+.project-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.project-item h3 {
+    color: var(--purple-soft);
+    margin-bottom: 10px;
 }
 
 /* =========================================
    CONTACT SECTION
    ========================================= */
 #contact {
-    background: #ffffff;
+    background: var(--bg-alt);
     text-align: center;
 }
 
@@ -229,45 +267,67 @@ nav ul li a:hover {
     margin: 15px auto;
     padding: 12px;
     max-width: 500px;
-    background: #f3ecfc;
+    background: var(--surface-2);
     border-radius: 10px;
 }
 
 .contact-info,
 .social-media,
 .message-section {
-    background: white;
+    background: var(--surface);
     padding: 25px;
     margin: 20px auto;
     max-width: 650px;
+    border: 1px solid var(--border);
     border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info h3,
+.social-media h3,
+.message-section h3,
+.map-section h3 {
+    color: var(--purple-soft);
+    margin-bottom: 10px;
 }
 
 .social-media a {
-    color: #8054b8;
+    color: var(--purple-soft);
     text-decoration: none;
     font-weight: bold;
     margin: 0 8px;
+}
+
+.social-media a:hover {
+    text-decoration: underline;
 }
 
 .message-section form {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    text-align: left;
 }
 
 .message-section input,
 .message-section textarea {
     padding: 12px;
-    border: 1px solid #c9b5e8;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
     border-radius: 8px;
     font-family: Arial, sans-serif;
 }
 
+.message-section input:focus,
+.message-section textarea:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 8px var(--glow);
+}
+
 .message-section button {
-    background: #8054b8;
-    color: white;
+    background: var(--purple);
+    color: #fff;
     padding: 12px;
     border: none;
     border-radius: 8px;
@@ -275,11 +335,11 @@ nav ul li a:hover {
 }
 
 .message-section button:hover {
-    background: #603b91;
+    background: var(--purple-dark);
 }
 
 /* =========================================
-   MAP PAGE
+   MAP
    ========================================= */
 .map-section {
     margin: 30px 0;
@@ -295,6 +355,8 @@ nav ul li a:hover {
     flex: 2 1 400px;
     height: 450px;
     border-radius: 10px;
+    border: 1px solid var(--border);
+    z-index: 1;
 }
 
 .place-list {
@@ -312,18 +374,30 @@ nav ul li a:hover {
 
 .place-list button {
     width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
     padding: 10px 12px;
     text-align: left;
-    border: 1px solid #ccc;
+    border: 1px solid var(--border);
     border-radius: 8px;
-    background: #fff;
+    background: var(--surface);
+    color: var(--text);
     cursor: pointer;
     font-size: 15px;
 }
 
 .place-list button:hover {
-    background: #f1e6fb;
-    border-color: #7b2cbf;
+    background: var(--surface-2);
+    border-color: var(--purple);
+}
+
+.place-list .thumb {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
 }
 
 /* Numbered pin */
@@ -335,10 +409,10 @@ nav ul li a:hover {
 .pin {
     width: 30px;
     height: 30px;
-    background: #7b2cbf;
+    background: var(--purple);
     border: 2px solid #fff;
     border-radius: 50% 50% 50% 0;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
     transform: rotate(-45deg);
 }
 
@@ -353,12 +427,23 @@ nav ul li a:hover {
     transform: rotate(45deg);
 }
 
+/* Map popup photo */
+.popup-box img {
+    display: block;
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
 /* =========================================
    FOOTER
    ========================================= */
 footer {
-    background: #4b326d;
-    color: white;
+    background: #000;
+    border-top: 1px solid var(--purple);
+    color: var(--text-muted);
     text-align: center;
     padding: 20px;
 }
