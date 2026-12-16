@@ -1,160 +1,482 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | My Personal Portfolio</title>
+
+    <meta name="description"
+        content="Contact Jenalyn L. Ojagan through email or social media.">
+
+    <title>Contact | Jenalyn L. Ojagan</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Leaflet Map CSS -->
     <link rel="stylesheet"
-          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-          crossorigin="">
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
 </head>
 
-<body>
+<body id="top">
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">My Portfolio</h2>
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+    <header class="header">
 
-            <ul>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
                 <li><a href="goals.html">Goals</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="projects.html">Projects</a></li>
             </ul>
+
         </nav>
+
     </header>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main>
+
+        <!-- CONTACT HERO SECTION -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-content">
+
+                <span>LET'S GET IN TOUCH</span>
+
+                <h1>Contact <span>Me</span></h1>
+
+                <p>
+                    Thank you for visiting my personal portfolio!
+                    I appreciate your time and interest in getting
+                    to know more about me. If you have questions,
+                    suggestions, or simply want to connect,
+                    feel free to reach out.
+                </p>
+
+                <a href="#contact-details" class="contact-btn">
+                    Get In Touch ↓
+                </a>
+
+            </div>
+
+            <div class="contact-hero-icon">
+
+                <div class="contact-icon-circle">
+                    ✉️
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT INFORMATION
+        ========================== -->
+        <section class="contact-details" id="contact-details">
+
+            <div class="contact-heading">
+
+                <span>CONTACT DETAILS</span>
+
+                <h2>Ways to Reach Me</h2>
+
+                <p>
+                    Feel free to contact me using the information below.
+                </p>
+
+            </div>
+
+            <div class="contact-card-container">
+
+                <!-- EMAIL CARD -->
+                <div class="contact-card">
+
+                    <div class="contact-card-icon">📧</div>
+
+                    <h3>Email Address</h3>
+
+                    <p>ojaganjenalyn@gmail.com</p>
+
+                    <a href="mailto:ojaganjenalyn@gmail.com">
+                        Send an Email →
+                    </a>
+
+                </div>
+
+
+                <!-- FACEBOOK CARD -->
+                <div class="contact-card">
+
+                    <div class="contact-card-icon">📱</div>
+
+                    <h3>Facebook</h3>
+
+                    <p>Jenalyn Ojagan</p>
+
+                    <a href="https://www.facebook.com/YOUR_FACEBOOK_USERNAME"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Visit My Facebook →
+                    </a>
+
+                </div>
+
+
+                <!-- LOCATION CARD -->
+                <div class="contact-card">
+
+                    <div class="contact-card-icon">📍</div>
+
+                    <h3>Location</h3>
+
+                    <p>Alae, Manolo Fortich, Bukidnon</p>
+
+                    <span class="contact-note">
+                        Northern Mindanao, Philippines
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             INTERACTIVE LOCATION MAP
+        ========================== -->
+        <section class="contact-map-section">
+
+            <div class="contact-heading">
+
+                <span>FIND MY AREA</span>
+
+                <h2>Location Map</h2>
+
+                <p>
+                    Explore the surrounding public places
+                    using the interactive map below.
+                </p>
+
+            </div>
+
+            <div class="map-container">
+
+                <!-- MAP HEADER -->
+                <div class="map-header">
+
+                    <span>📍</span>
+
+                    <div>
+                        <h3>My Location Areas</h3>
+                        <p>Manolo Fortich • Alae Centro • San Isidro</p>
+                    </div>
+
+                </div>
+
+                <!-- MAP DISPLAY -->
+                <div id="map"></div>
+
+                <!-- MAP DESCRIPTION -->
+                <p class="map-note">
+                    Click each map marker to view the location name.
+                    Locations shown are approximate public area references.
+                </p>
+
+            </div>
+
+
+            <!-- LOCATION GOOGLE MAP LINK -->
+            <div class="contact-card">
+
+                <div class="contact-card-icon">📍</div>
+
+                <h3>Location</h3>
+
+                <p>Manolo Fortich, Bukidnon</p>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Manolo+Fortich+Bukidnon"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Location →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MESSAGE FORM
+        ========================== -->
+        <section class="message-section">
+
+            <div class="message-wrapper">
+
+                <!-- MESSAGE INTRODUCTION -->
+                <div class="message-intro">
+
+                    <span>SEND A MESSAGE</span>
+
+                    <h2>Have Something to Say?</h2>
+
+                    <p>
+                        I would be happy to hear from you!
+                        Fill out the form and send me your message.
+                        Your feedback and suggestions are always welcome.
+                    </p>
+
+                    <div class="message-decoration">
+                        💜
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE FORM -->
+                <div class="message-form-container">
+
+                    <form action="mailto:ojaganjenalyn@gmail.com"
+                        method="post"
+                        enctype="text/plain">
+
+                        <label for="name">Your Name</label>
+
+                        <input type="text"
+                            id="name"
+                            name="Name"
+                            placeholder="Enter your full name"
+                            required>
+
+
+                        <label for="email">Your Email</label>
+
+                        <input type="email"
+                            id="email"
+                            name="Email"
+                            placeholder="Enter your email address"
+                            required>
+
+
+                        <label for="subject">Subject</label>
+
+                        <input type="text"
+                            id="subject"
+                            name="Subject"
+                            placeholder="Enter your subject"
+                            required>
+
+
+                        <label for="message">Your Message</label>
+
+                        <textarea id="message"
+                            name="Message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required></textarea>
+
+
+                        <button type="submit">
+                            Send Message →
+                        </button>
+
+                    </form>
+
+                    <p class="form-note">
+                        Your default email application will open
+                        when you submit this form.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CLOSING SECTION
+        ========================== -->
+        <section class="contact-closing">
+
+            <h2>Thank You for Visiting!</h2>
+
+            <p>
+                I appreciate you taking the time to explore
+                my personal portfolio. Have a wonderful day!
+            </p>
+
+            <a href="index.html" class="contact-btn">
+                Back to Home →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <a href="#top" class="back-top">
+            ↑ Back to Top
+        </a>
 
         <p>
-            Thank you for visiting my personal portfolio!
-            If you want to know more about me or my projects,
-            feel free to contact me through the details below.
+            © 2026 <strong>Jenalyn L. Ojagan</strong>.
+            All Rights Reserved.
         </p>
 
-        <!-- Contact Information -->
-        <div class="contact-info">
-            <h3>Contact Information</h3>
+        <p class="footer-subtitle">
+            Personal Portfolio | BSIT Student |
+            Northern Bukidnon State College
+        </p>
 
-            <p>
-                <strong>Email:</strong>
-                ojaganjenalyn@gmail.com
-            </p>
-
-            <p>
-                <strong>Facebook:</strong>
-                Jenalyn Ojagan
-            </p>
-
-            <p>
-                <strong>Location:</strong>
-                Zone 6, Alae, San Isidro
-            </p>
-        </div>
-
-        <!-- Location Map -->
-        <div class="map-section">
-            <h3>My Location Map</h3>
-
-            <p>
-                These are some important places around my area.
-                Click a marker to see its name.
-            </p>
-
-            <div id="map"></div>
-        </div>
-
-        <!-- Social Media -->
-        <div class="social-media">
-            <h3>Connect With Me</h3>
-
-            <p>
-                You can reach me through my email
-                or find me on Facebook.
-            </p>
-
-            <a href="mailto:ojaganjenalyn@gmail.com">Send an Email</a>
-        </div>
-
-        <!-- Message Section -->
-        <div class="message-section">
-            <h3>Send Me a Message</h3>
-
-            <form action="mailto:ojaganjenalyn@gmail.com"
-                  method="post"
-                  enctype="text/plain">
-
-                <label for="name">Your Name:</label>
-                <input type="text" id="name" name="Name"
-                       placeholder="Enter your name" required>
-
-                <label for="email">Your Email:</label>
-                <input type="email" id="email" name="Email"
-                       placeholder="Enter your email" required>
-
-                <label for="message">Your Message:</label>
-                <textarea id="message" name="Message" rows="5"
-                          placeholder="Write your message here..."
-                          required></textarea>
-
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Jenalyn L. Ojagan | My Portfolio</p>
-        <p>All Rights Reserved.</p>
     </footer>
 
-    <!-- Leaflet Map JS -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-            crossorigin=""></script>
+
+    <!-- =========================
+         LEAFLET MAP JAVASCRIPT
+    ========================== -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
     <script>
-        // List of location markers: [name, latitude, longitude]
-        // NOTE: these coordinates are PLACEHOLDERS. Replace them with the real ones.
+
+        // LOCATION MARKERS
+        // Approximate public area coordinates
+
         const locations = [
-            { name: "Home",           lat: 8.4000, lng: 124.8500 },
-            { name: "Jollibee",       lat: 8.4020, lng: 124.8520 },
-            { name: "Church",         lat: 8.4010, lng: 124.8480 },
-            { name: "NBSC",           lat: 8.3990, lng: 124.8540 },
-            { name: "Police Station", lat: 8.3980, lng: 124.8490 },
-            { name: "Fire Station",   lat: 8.4030, lng: 124.8510 },
-            { name: "Barangay Hall",  lat: 8.4005, lng: 124.8465 }
-            // Add 3 more here, for example:
-            // { name: "Place Name", lat: 0.0000, lng: 0.0000 },
+
+            {
+                name: "Jollibee",
+                lat: 8.4020,
+                lng: 124.8520
+            },
+
+            {
+                name: "Church",
+                lat: 8.4010,
+                lng: 124.8480
+            },
+
+            {
+                name: "Northern Bukidnon State College",
+                lat: 8.3990,
+                lng: 124.8540
+            },
+
+            {
+                name: "Police Station",
+                lat: 8.3980,
+                lng: 124.8490
+            },
+
+            {
+                name: "Fire Station",
+                lat: 8.4030,
+                lng: 124.8510
+            },
+
+            {
+                name: "Barangay Hall",
+                lat: 8.4005,
+                lng: 124.8465
+            },
+
+            {
+                name: "Home Area (Approximate)",
+                lat: 8.36765,
+                lng: 124.86597
+            },
+
+            {
+                name: "Manolo Fortich, Bukidnon",
+                lat: 8.36765,
+                lng: 124.86597
+            },
+
+            {
+                name: "Alae Centro, Manolo Fortich",
+                lat: 8.42041,
+                lng: 124.81388
+            },
+
+            {
+                name: "San Isidro, Alae, Manolo Fortich",
+                lat: 8.43502,
+                lng: 124.81172
+            }
+
         ];
 
-        // Create the map centered on the first location (Home)
-        const map = L.map("map").setView([locations[0].lat, locations[0].lng], 15);
 
-        // Load the map tiles from OpenStreetMap
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-            maxZoom: 19,
-            attribution: "&copy; OpenStreetMap contributors"
-        }).addTo(map);
+        // CREATE MAP
+        const map = L.map("map");
 
-        // Add a marker for each location
-        locations.forEach(function (place) {
-            L.marker([place.lat, place.lng])
-                .addTo(map)
-                .bindPopup("<strong>" + place.name + "</strong>");
+
+        // OPENSTREETMAP TILES
+        L.tileLayer(
+            "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            {
+                maxZoom: 19,
+                attribution: '&copy; OpenStreetMap contributors'
+            }
+        ).addTo(map);
+
+
+        // ADD LOCATION MARKERS
+        const markers = [];
+
+        locations.forEach(function(place) {
+
+            const marker = L.marker([
+                place.lat,
+                place.lng
+            ]).addTo(map);
+
+            marker.bindPopup(
+                "<strong>📍 " + place.name + "</strong>"
+            );
+
+            markers.push(marker);
+
         });
+
+
+        // AUTOMATICALLY DISPLAY ALL MARKERS
+        const markerGroup = L.featureGroup(markers);
+
+        map.fitBounds(markerGroup.getBounds(), {
+            padding: [40, 40]
+        });
+
     </script>
 
 </body>
-
-</html>
+ </html>

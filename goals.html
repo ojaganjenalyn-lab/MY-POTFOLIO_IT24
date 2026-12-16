@@ -1,66 +1,449 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Goals | My Personal Portfolio</title>
+
+    <meta name="description"
+        content="Explore the personal, academic, and career goals of Jenalyn L. Ojagan.">
+
+    <title>My Goals | Jenalyn L. Ojagan</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
 </head>
 
-<body>
+<body id="top">
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">My Portfolio</h2>
 
-            <ul>
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="goals.html">Goals</a></li>
+                <li><a href="goals.html" class="active">Goals</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="projects.html">Projects</a></li>
             </ul>
+
         </nav>
+
     </header>
 
-    <!-- Goals Section -->
-    <section id="goals">   
-        <h2>My Goals in Life</h2>
 
-        <div class="cards">
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main>
 
-            <div class="card">
-                <h3>Finish My Studies</h3>
-                <p>To successfully finish my college education.</p>
+
+        <!-- GOALS HERO SECTION -->
+        <section class="goals-hero">
+
+            <div class="goals-hero-content">
+
+                <span>MY DREAMS AND ASPIRATIONS</span>
+
+                <h1>
+                    My Goals in <span>Life</span>
+                </h1>
+
+                <p>
+                    Everyone has dreams and ambitions that inspire
+                    them to keep moving forward. As an IT student,
+                    I want to continue learning, improve myself,
+                    build a successful career, and create a better
+                    future for myself and my family.
+                </p>
+
+                <a href="#my-goals" class="goals-btn">
+                    Explore My Goals ↓
+                </a>
+
             </div>
 
-            <div class="card">
-                <h3>Become a Programmer</h3>
-                <p>To improve my programming skills and become a successful IT professional.</p>
+            <div class="goals-hero-image">
+
+                <div class="goals-circle">
+                    🎯
+                </div>
+
             </div>
 
-            <div class="card">
-                <h3>Help My Family</h3>
-                <p>To give my family a comfortable and happy life.</p>
+        </section>
+
+
+        <!-- =========================
+             INTRODUCTION
+        ========================== -->
+        <section class="goals-intro">
+
+            <div class="goals-heading">
+
+                <span>MY PURPOSE</span>
+
+                <h2>What Keeps Me Motivated?</h2>
+
             </div>
 
-            <div class="card">
-                <h3>Improve Myself</h3>
-                <p>To become more confident, responsible, and independent.</p>
+            <p>
+                My goals remind me why I started and encourage me
+                to keep working hard despite challenges. I know
+                that achieving my dreams takes time, patience,
+                dedication, and continuous learning. I believe
+                that every small step matters in building the
+                future I want.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             SHORT-TERM GOALS
+        ========================== -->
+        <section class="my-goals-section" id="my-goals">
+
+            <div class="goals-heading">
+
+                <span>STEP BY STEP</span>
+
+                <h2>My Short-Term Goals</h2>
+
+                <p>
+                    Things I want to accomplish while studying.
+                </p>
+
             </div>
 
-        </div>
-    </section>
+            <div class="goal-cards">
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
-        <p>All Rights Reserved.</p>
+                <!-- GOAL 01 -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">🎓</div>
+
+                    <span class="goal-number">01</span>
+
+                    <h3>Finish My Studies</h3>
+
+                    <p>
+                        Successfully complete my college education
+                        and earn my degree in Information Technology.
+                    </p>
+
+                </div>
+
+
+                <!-- GOAL 02 -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">💻</div>
+
+                    <span class="goal-number">02</span>
+
+                    <h3>Improve My Programming Skills</h3>
+
+                    <p>
+                        Practice coding, explore different programming
+                        languages, and develop my problem-solving abilities.
+                    </p>
+
+                </div>
+
+
+                <!-- GOAL 03 -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">📚</div>
+
+                    <span class="goal-number">03</span>
+
+                    <h3>Learn New Technologies</h3>
+
+                    <p>
+                        Explore modern technologies, web development,
+                        and other areas of Information Technology.
+                    </p>
+
+                </div>
+
+
+                <!-- GOAL 04 -->
+                <div class="goal-card">
+
+                    <div class="goal-icon">🌱</div>
+
+                    <span class="goal-number">04</span>
+
+                    <h3>Improve Myself</h3>
+
+                    <p>
+                        Become more confident, responsible,
+                        independent, and willing to face challenges.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             LONG-TERM GOALS
+        ========================== -->
+        <section class="long-term-section">
+
+            <div class="goals-heading">
+
+                <span>LOOKING AHEAD</span>
+
+                <h2>My Long-Term Goals</h2>
+
+                <p>
+                    The future I want to build through hard work and determination.
+                </p>
+
+            </div>
+
+            <div class="long-goal-container">
+
+                <!-- CAREER GOAL -->
+                <div class="long-goal-card">
+
+                    <div class="long-goal-icon">👩‍💻</div>
+
+                    <div>
+
+                        <h3>Become a Successful IT Professional</h3>
+
+                        <p>
+                            Build a career in the technology industry
+                            and apply the knowledge and skills I gained
+                            throughout my education.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAMILY GOAL -->
+                <div class="long-goal-card">
+
+                    <div class="long-goal-icon">🏡</div>
+
+                    <div>
+
+                        <h3>Give My Family a Better Life</h3>
+
+                        <p>
+                            Work hard so I can support my family,
+                            provide their needs, and give them a
+                            comfortable and happy life.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FINANCIAL GOAL -->
+                <div class="long-goal-card">
+
+                    <div class="long-goal-icon">💰</div>
+
+                    <div>
+
+                        <h3>Achieve Financial Independence</h3>
+
+                        <p>
+                            Become financially responsible and
+                            build a stable future through my
+                            education and career.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COMMUNITY GOAL -->
+                <div class="long-goal-card">
+
+                    <div class="long-goal-icon">🤝</div>
+
+                    <div>
+
+                        <h3>Help Other People</h3>
+
+                        <p>
+                            Use my knowledge, skills, and experiences
+                            to help others and make a positive
+                            contribution to my community.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PERSONAL VALUES
+        ========================== -->
+        <section class="values-section">
+
+            <div class="goals-heading">
+
+                <span>WHAT GUIDES ME</span>
+
+                <h2>My Personal Values</h2>
+
+                <p>
+                    The values that inspire me to become a better person.
+                </p>
+
+            </div>
+
+            <div class="values-grid">
+
+                <!-- FAITH -->
+                <div class="value-card">
+
+                    <span>🙏</span>
+
+                    <h3>Faith</h3>
+
+                    <p>
+                        Trusting God and staying hopeful throughout my journey.
+                    </p>
+
+                </div>
+
+
+                <!-- DETERMINATION -->
+                <div class="value-card">
+
+                    <span>💪</span>
+
+                    <h3>Determination</h3>
+
+                    <p>
+                        Continuing to work hard even when things become difficult.
+                    </p>
+
+                </div>
+
+
+                <!-- FAMILY -->
+                <div class="value-card">
+
+                    <span>❤️</span>
+
+                    <h3>Family</h3>
+
+                    <p>
+                        Making my family one of the reasons I strive for success.
+                    </p>
+
+                </div>
+
+
+                <!-- PERSONAL GROWTH -->
+                <div class="value-card">
+
+                    <span>🌷</span>
+
+                    <h3>Growth</h3>
+
+                    <p>
+                        Learning from experiences and improving myself every day.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             MOTIVATIONAL SECTION
+        ========================== -->
+        <section class="goals-motivation">
+
+            <div class="motivation-content">
+
+                <span>MY PERSONAL REMINDER</span>
+
+                <h2>
+                    "Malayo pa, pero<br>
+                    malayo na."
+                </h2>
+
+                <p>
+                    I may still have a long way to go, but I am
+                    proud of how far I have come. I will continue
+                    to work hard, believe in myself, and take
+                    every opportunity to get closer to my dreams.
+                </p>
+
+                <a href="about.html" class="goals-btn">
+                    Know More About Me →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <a href="#top" class="back-top">
+            ↑ Back to Top
+        </a>
+
+        <p>
+            © 2026 <strong>Jenalyn L. Ojagan</strong>.
+            All Rights Reserved.
+        </p>
+
+        <p class="footer-subtitle">
+            Personal Portfolio | BSIT Student |
+            Northern Bukidnon State College
+        </p>
+
     </footer>
 
-</body>
 
- </html>
+</body>
+</html>

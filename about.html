@@ -1,107 +1,376 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | My Personal Portfolio</title>
+
+    <meta name="description"
+        content="Get to know Jenalyn L. Ojagan, her background, education, hobbies, interests, and goals.">
+
+    <title>About Me | Jenalyn L. Ojagan</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">My Portfolio</h2>
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+    <header class="header">
+        <nav class="navbar">
 
-            <ul>
+            <a href="index.html" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                 <li><a href="skills.html">Skills</a></li>
                 <li><a href="goals.html">Goals</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="projects.html">Projects</a></li>
             </ul>
+
         </nav>
     </header>
 
-    <!-- About Me Section -->
-    <section id="about">
-        <h2>About Me</h2>
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main>
+
+        <!-- ABOUT HERO SECTION -->
+        <section class="about-hero">
+
+            <div class="about-hero-content">
+
+                <span class="about-label">GET TO KNOW ME</span>
+
+                <h1>About <span>Me</span></h1>
+
+                <p>
+                    Hello! I'm Jenalyn L. Ojagan, a Bachelor of Science
+                    in Information Technology student at Northern
+                    Bukidnon State College.
+                </p>
+
+                <p>
+                    I enjoy learning new things, especially about
+                    technology and programming. I consider myself
+                    creative, hardworking, and willing to improve
+                    my knowledge and abilities. Every day is an
+                    opportunity for me to learn something new
+                    and become better.
+                </p>
+
+                <a href="#personal-info" class="about-btn">
+                    Discover More ↓
+                </a>
+
+            </div>
+
+            <div class="about-decoration">
+                <div class="about-circle">
+                    <span>👩‍💻</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL INFORMATION -->
+        <section class="about-section" id="personal-info">
+
+            <div class="about-heading">
+                <span>PERSONAL DETAILS</span>
+                <h2>Personal Information</h2>
+                <p>A little information about myself.</p>
+            </div>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <span class="info-icon">👤</span>
+                    <h3>Full Name</h3>
+                    <p>Jenalyn L. Ojagan</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">♀️</span>
+                    <h3>Gender</h3>
+                    <p>Female</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">🎂</span>
+                    <h3>Age</h3>
+                    <p>20 years old</p>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-icon">📍</span>
+                    <h3>Location</h3>
+                    <p>Zone 6, Alae, San Isidro</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATIONAL BACKGROUND -->
+        <section class="education-section">
+
+            <div class="about-heading">
+                <span>MY ACADEMIC JOURNEY</span>
+                <h2>Educational Background</h2>
+                <p>My current educational journey and learning experience.</p>
+            </div>
+
+            <div class="education-card">
+
+                <div class="education-icon">🎓</div>
+
+                <div class="education-content">
+
+                    <span>COLLEGE EDUCATION</span>
+
+                    <h3>Northern Bukidnon State College</h3>
+
+                    <p>
+                        Bachelor of Science in Information Technology
+                    </p>
+
+                    <p class="education-level">
+                        College Student
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY HOBBIES -->
+        <section class="about-section">
+
+            <div class="about-heading">
+                <span>WHAT I ENJOY</span>
+                <h2>My Hobbies</h2>
+                <p>Things I love doing during my free time.</p>
+            </div>
+
+            <div class="interest-grid">
+
+                <div class="interest-card">
+                    <span>😴</span>
+                    <h3>Sleeping</h3>
+                    <p>One of my favorite ways to relax and recharge.</p>
+                </div>
+
+                <div class="interest-card">
+                    <span>🐱</span>
+                    <h3>Playing with Cats</h3>
+                    <p>I enjoy spending time and playing with cats.</p>
+                </div>
+
+                <div class="interest-card">
+                    <span>🎧</span>
+                    <h3>Listening to Music</h3>
+                    <p>Music helps me relax and enjoy my free time.</p>
+                </div>
+
+                <div class="interest-card">
+                    <span>🎬</span>
+                    <h3>Watching Movies</h3>
+                    <p>I enjoy watching different kinds of movies.</p>
+                </div>
+
+                <div class="interest-card">
+                    <span>✨</span>
+                    <h3>Exploring New Things</h3>
+                    <p>I love discovering and learning something new.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY INTERESTS -->
+        <section class="interest-section">
+
+            <div class="about-heading">
+                <span>MY PASSIONS</span>
+                <h2>My Interests</h2>
+                <p>Things that inspire me to learn and grow.</p>
+            </div>
+
+            <div class="interest-list">
+
+                <div class="interest-item">
+                    <span>💻</span>
+                    <p>Web Development</p>
+                </div>
+
+                <div class="interest-item">
+                    <span>⌨️</span>
+                    <p>Programming</p>
+                </div>
+
+                <div class="interest-item">
+                    <span>🖥️</span>
+                    <p>Computer Technology</p>
+                </div>
+
+                <div class="interest-item">
+                    <span>📚</span>
+                    <p>Learning New Technologies</p>
+                </div>
+
+                <div class="interest-item">
+                    <span>🤖</span>
+                    <p>Artificial Intelligence</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL GOALS -->
+        <section class="goals-section">
+
+            <div class="about-heading">
+                <span>MY DREAMS AND ASPIRATIONS</span>
+                <h2>My Personal Goals</h2>
+                <p>What I want to achieve in life.</p>
+            </div>
+
+            <div class="goals-container">
+
+                <div class="goal-item">
+                    <span>01</span>
+                    <p>Finish my college education.</p>
+                </div>
+
+                <div class="goal-item">
+                    <span>02</span>
+                    <p>Improve my programming and technical skills.</p>
+                </div>
+
+                <div class="goal-item">
+                    <span>03</span>
+                    <p>Become a successful IT professional.</p>
+                </div>
+
+                <div class="goal-item">
+                    <span>04</span>
+                    <p>Help and support my family.</p>
+                </div>
+
+                <div class="goal-item">
+                    <span>05</span>
+                    <p>Continue learning and improving myself.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAVORITE THINGS -->
+        <section class="about-section">
+
+            <div class="about-heading">
+                <span>A FEW OF MY FAVORITES</span>
+                <h2>My Favorite Things</h2>
+                <p>Some simple things that make me happy.</p>
+            </div>
+
+            <div class="favorites-grid">
+
+                <div class="favorite-card">
+                    <span>💜</span>
+                    <h3>Favorite Color</h3>
+                    <p>Purple</p>
+                </div>
+
+                <div class="favorite-card">
+                    <span>🎵</span>
+                    <h3>Favorite Activity</h3>
+                    <p>Listening to Music</p>
+                </div>
+
+                <div class="favorite-card">
+                    <span>🐈</span>
+                    <h3>Favorite Animal</h3>
+                    <p>Cats</p>
+                </div>
+
+                <div class="favorite-card">
+                    <span>🍿</span>
+                    <h3>Favorite Pastime</h3>
+                    <p>Watching Movies</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING MESSAGE -->
+        <section class="about-closing">
+
+            <h2>Still Learning, Still Growing.</h2>
+
+            <p>
+                I believe that every small step brings me closer
+                to my dreams. I am excited to continue my journey,
+                explore new opportunities, and build a better future.
+            </p>
+
+            <a href="skills.html" class="about-btn">
+                Explore My Skills →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <a href="#top" class="back-top">↑ Back to Top</a>
 
         <p>
-            Hello! My name is Jenalyn L. Ojagan.
-            I am a student who enjoys learning new things,
-            especially about technology and programming.
-            I am creative, hardworking, and always willing
-            to improve my skills and knowledge.
+            © 2026 <strong>Jenalyn L. Ojagan</strong>.
+            All Rights Reserved.
         </p>
 
-        <!-- Personal Information -->
-        <h3>Personal Information</h3>
+        <p class="footer-subtitle">
+            Personal Portfolio | BSIT Student |
+            Northern Bukidnon State College
+        </p>
 
-        <p><strong>Gender:</strong> Female</p>
-        <p><strong>Age:</strong> 20 years old</p>
-        <p><strong>Location:</strong> Zone 6, Alae, San Isidro</p>
-
-        <!-- Educational Background -->
-        <h3>Educational Background</h3>
-
-        <p><strong>School:</strong> Northern Bukidnon State College</p>
-        <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
-        <p><strong>Year Level:</strong> College Student</p>
-
-        <!-- Hobbies -->
-        <h3>My Hobbies</h3>
-
-        <ul>
-            <li>Sleeping</li>
-            <li>Playing with Cats</li>
-            <li>Listening to Music</li>
-            <li>Watching Movies</li>
-            <li>Exploring New Things</li>
-        </ul>
-
-        <!-- Interests -->
-        <h3>My Interests</h3>
-
-        <ul>
-            <li>Web Development</li>
-            <li>Programming</li>
-            <li>Computer Technology</li>
-            <li>Learning New Technologies</li>
-            <li>Exploring Artificial Intelligence</li>
-        </ul>
-
-        <!-- Personal Goals -->
-        <h3>My Personal Goals</h3>
-
-        <ul>
-            <li>Finish my college education.</li>
-            <li>Improve my programming skills.</li>
-            <li>Become a successful IT professional.</li>
-            <li>Help and support my family.</li>
-            <li>Continue learning and improving myself.</li>
-        </ul>
-
-        <!-- Favorite Things -->
-        <h3>My Favorite Things</h3>
-
-        <ul>
-            <li>Favorite Color: Purple</li>
-            <li>Favorite Activity: Listening to Music</li>
-            <li>Favorite Animal: Cats</li>
-            <li>Favorite Pastime: Watching Movies</li>
-         </ul>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
-        <p>All Rights Reserved.</p>
     </footer>
 
 </body>
-
- </html>
+</html>

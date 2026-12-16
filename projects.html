@@ -1,4 +1,5 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -11,62 +12,157 @@
 <body>
 
     <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">My Portfolio</h2>
+    <header class="header">
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
 
-            <ul>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
                 <li><a href="goals.html">Goals</a></li>
                 <li><a href="contact.html">Contact</a></li>
-             </ul>
+            </ul>
         </nav>
     </header>
 
-    <!-- Projects Section -->
-    <section class="projects">
-        <h2>My Projects</h2>
+    <!-- Projects Hero Section -->
+    <section class="projects-hero">
+        <div class="projects-content">
+            <span class="section-label">MY WORK</span>
 
-        <p>
-            Here are some of my projects created as part of my
-            learning journey as a BSIT student.
-        </p>
-
-        <div class="project-item">
-            <h3>IT24A Project</h3>
+            <h1>My <span>Projects</span></h1>
 
             <p>
-                This project showcases my activities and outputs
-                in IT24A.
+                Welcome to my project collection! These are some of my
+                activities and outputs that represent my learning journey
+                and continuous improvement as a BSIT student.
             </p>
-
-            <!-- Live Project Link -->
-            <a href="https://ojaganjenalyn-lab.github.io/IT24A/"
-               class="btn"
-               target="_blank"
-               rel="noopener noreferrer">
-                View My Project
-            </a>
-
-            <!-- GitHub Repository Link -->
-            <a href="https://github.com/ojaganjenalyn-lab/IT24A"
-               class="btn"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Source Code on GitHub
-            </a>
         </div>
     </section>
 
+    <!-- Projects Section -->
+    <section class="projects-section">
+
+        <div class="projects-heading">
+            <h2>Featured Projects</h2>
+            <p>Explore some of my academic projects and activities.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+
+                <span class="project-category">Academic Project</span>
+
+                <h3>IT24A Project</h3>
+
+                <p>
+                    This project showcases my activities, outputs, and
+                    practical exercises in IT24A. It reflects my experience
+                    in applying what I have learned in web development.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Web Development</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="https://ojaganjenalyn-lab.github.io/IT24A/"
+                       class="btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Live Project
+                    </a>
+
+                    <a href="https://github.com/ojaganjenalyn-lab/IT24A"
+                       class="btn btn-outline"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Repository
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-icon">☕</div>
+
+                <span class="project-category">Web Design</span>
+
+                <h3>Coffee Shop Website</h3>
+
+                <p>
+                    A simple coffee shop website created using HTML and CSS.
+                    This project helped me practice website structure,
+                    styling, layout, and basic web design.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>VS Code</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="contact.html" class="btn">
+                        More Information
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-icon">🍽️</div>
+
+                <span class="project-category">Java Programming</span>
+
+                <h3>Cafeteria Ordering System</h3>
+
+                <p>
+                    A Java-based cafeteria ordering system developed as
+                    a programming activity. It focuses on managing orders,
+                    displaying menu items, and calculating the total amount.
+                </p>
+
+                <div class="project-tags">
+                    <span>Java</span>
+                    <span>NetBeans</span>
+                    <span>Programming</span>
+                </div>
+
+                <div class="project-buttons">
+                    <a href="contact.html" class="btn">
+                        More Information
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="project-message">
+        <h2>Every Project Is a Learning Experience</h2>
+
+        <p>
+            I believe that every project helps me improve my skills,
+            develop my creativity, and become a better future IT professional.
+        </p>
+
+        <a href="contact.html" class="btn">Contact Me</a>
+    </section>
+
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
         <p>&copy; 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
         <p>All Rights Reserved.</p>
     </footer>
 
 </body>
-
-</html>
+ </html>

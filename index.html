@@ -1,71 +1,338 @@
 
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | My Personal Portfolio</title>
+
+    <meta name="description"
+        content="The personal portfolio of Jenalyn L. Ojagan, a BSIT student at Northern Bukidnon State College.">
+
+    <title>Home | Jenalyn L. Ojagan</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
- </head>
 
-<body>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <h2 class="logo">My Portfolio</h2>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
-            <ul>
-                <li><a href="index.html">Home</a></li>
+</head>
+
+<body id="top">
+
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                 <li><a href="skills.html">Skills</a></li>
+                <li><a href="skills.html">Skills</a></li>
                 <li><a href="goals.html">Goals</a></li>
                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="projects.html">Projects</a></li>
             </ul>
+
         </nav>
+
     </header>
 
-    <!-- Home Section -->
-    <section class="home">
-        <div class="home-content">
-            <h3>Hello, Welcome to My Portfolio!</h3>
 
-            <h1>I'm Jenalyn L. Ojagan</h1>
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+    <main>
 
-            <h2>BSIT Student</h2>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="welcome-text">
+                    WELCOME TO MY PERSONAL PORTFOLIO
+                </span>
+
+                <h1>
+                    Hello, I'm <span>Jenalyn L. Ojagan</span>
+                </h1>
+
+                <h2>BSIT Student | Future IT Professional</h2>
+
+                <p>
+                    I am a Bachelor of Science in Information Technology
+                    student at Northern Bukidnon State College.
+                    I am passionate about learning technology,
+                    exploring programming, and improving my skills
+                    through new experiences and challenges.
+                </p>
+
+
+                <!-- HERO BUTTONS -->
+                <div class="hero-buttons">
+
+                    <a href="about.html" class="btn primary-btn">
+                        Explore My Portfolio →
+                    </a>
+
+                    <a href="contact.html" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+
+                <!-- HERO INFORMATION -->
+                <div class="hero-info">
+
+                    <div>
+                        <h3>BSIT</h3>
+                        <p>My Course</p>
+                    </div>
+
+                    <div>
+                        <h3>NBSC</h3>
+                        <p>My College</p>
+                    </div>
+
+                    <div>
+                        <h3>Learning</h3>
+                        <p>My Journey</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE IMAGE -->
+            <div class="hero-image">
+
+                <div class="image-background"></div>
+
+                <img src="img/jenalyn.jpeg"
+                    alt="Profile picture of Jenalyn L. Ojagan">
+
+                <div class="image-caption">
+
+                    <h3>Jenalyn L. Ojagan</h3>
+
+                    <p>BSIT Student</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABOUT MY PORTFOLIO
+        ========================== -->
+        <section class="intro-section">
+
+            <div class="section-heading">
+
+                <span>GET TO KNOW ME</span>
+
+                <h2>About My Portfolio</h2>
+
+                <p>
+                    A little introduction to who I am and what
+                    I am working toward.
+                </p>
+
+            </div>
+
+            <div class="intro-content">
+
+                <div class="intro-icon">💻</div>
+
+                <p>
+                    This personal portfolio serves as a collection
+                    of my background, interests, developing skills,
+                    academic activities, and future aspirations.
+                    It represents my journey as an IT student and
+                    my continuous effort to learn, grow, and become
+                    a better version of myself.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PORTFOLIO HIGHLIGHTS
+        ========================== -->
+        <section class="highlights">
+
+            <div class="section-heading">
+
+                <span>EXPLORE MY WEBSITE</span>
+
+                <h2>What You'll Find Here</h2>
+
+                <p>
+                    Discover more about my journey, abilities,
+                    and aspirations.
+                </p>
+
+            </div>
+
+            <div class="card-container">
+
+
+                <!-- ABOUT CARD -->
+                <div class="portfolio-card">
+
+                    <div class="card-icon">👩‍💻</div>
+
+                    <h3>About Me</h3>
+
+                    <p>
+                        Learn more about my personal background,
+                        interests, and experiences as a student.
+                    </p>
+
+                    <a href="about.html">
+                        Discover More →
+                    </a>
+
+                </div>
+
+
+                <!-- SKILLS CARD -->
+                <div class="portfolio-card">
+
+                    <div class="card-icon">⚙️</div>
+
+                    <h3>My Skills</h3>
+
+                    <p>
+                        Explore my technical knowledge,
+                        programming experience, and personal skills.
+                    </p>
+
+                    <a href="skills.html">
+                        View My Skills →
+                    </a>
+
+                </div>
+
+
+                <!-- GOALS CARD -->
+                <div class="portfolio-card">
+
+                    <div class="card-icon">🎯</div>
+
+                    <h3>My Goals</h3>
+
+                    <p>
+                        Discover my short-term and long-term
+                        goals for my education and future career.
+                    </p>
+
+                    <a href="goals.html">
+                        Explore My Goals →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PERSONAL MOTIVATION
+        ========================== -->
+        <section class="motivation">
+
+            <div class="motivation-content">
+
+                <span>MY PERSONAL JOURNEY</span>
+
+                <h2>
+                    Learning Today,<br>
+                    Building Tomorrow.
+                </h2>
+
+                <p>
+                    Every experience is an opportunity to learn.
+                    I believe that success comes from patience,
+                    determination, and the willingness to improve.
+                    My journey may not always be easy, but I am
+                    committed to achieving my dreams one step at a time.
+                </p>
+
+                <a href="goals.html" class="btn primary-btn">
+                    Know My Goals →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTACT SECTION
+        ========================== -->
+        <section class="contact-cta">
+
+            <h2>Let's Connect!</h2>
 
             <p>
-                Welcome to my personal portfolio website!
-                I am a Bachelor of Science in Information Technology
-                student at Northern Bukidnon State College.
-                This website showcases my personal information,
-                skills, projects, and goals as an IT student.
+                Thank you for visiting my personal portfolio.
+                Feel free to explore my website and get in touch.
             </p>
 
-            <a href="about.html" class="btn">Explore More</a>
-        </div>
+            <a href="contact.html" class="btn primary-btn">
+                Get In Touch →
+            </a>
 
-        <div class="home-image">
-            <img src="img/jenalyn.jpeg" alt="My Profile Picture">
-        </div>
-    </section>
+        </section>
 
-    <!-- Welcome Section -->
-    <section class="welcome">
-        <h2>About My Portfolio</h2>
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <a href="#top" class="back-top">
+            ↑ Back to Top
+        </a>
 
         <p>
-            This portfolio is created to introduce myself and
-            share my learning journey in the field of Information
-            Technology. It also contains the activities and
-            projects I have worked on as a student.
+            © 2026 <strong>Jenalyn L. Ojagan</strong>.
+            All Rights Reserved.
         </p>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
+        <p class="footer-subtitle">
+            Personal Portfolio | BSIT Student |
+            Northern Bukidnon State College
+        </p>
+
     </footer>
 
- </body>
- </html>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

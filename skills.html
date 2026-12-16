@@ -1,132 +1,252 @@
 
-
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills | My Personal Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Navigation Bar -->
-    <header>
-        <nav>
+    <header class="header">
+        <nav class="navbar">
             <h2 class="logo">MyPortfolio</h2>
 
-            <ul>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                 <li><a href="contact.html">Contact</a></li>
+                <li><a href="skills.html" class="active">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
                 <li><a href="goals.html">Goals</a></li>
-
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Skills Section -->
-    <section id="skills">
+    <!-- Skills Hero Section -->
+    <section class="skills-hero">
+        <div class="skills-hero-content">
+            <span class="section-label">WHAT I CAN DO</span>
 
-        <h2>My Skills</h2>
+            <h1>My <span>Skills</span></h1>
+
+            <p>
+                Every skill starts with learning and practice.
+                Here are some of the technical and personal skills
+                I have developed and continue to improve as a
+                Bachelor of Science in Information Technology student.
+            </p>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="skills-section">
+
+        <div class="skills-heading">
+            <h2>Technical Skills</h2>
+            <p>
+                Knowledge and abilities I am developing in Information Technology.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <!-- HTML -->
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <p>
+                    Basic knowledge of creating and structuring
+                    web pages using HTML.
+                </p>
+            </div>
+
+            <!-- CSS -->
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>
+                    Learning how to design websites using colors,
+                    layouts, spacing, and styling.
+                </p>
+            </div>
+
+            <!-- Java -->
+            <div class="skill-card">
+                <div class="skill-icon">☕</div>
+                <h3>Java Programming</h3>
+                <p>
+                    Practicing programming concepts and creating
+                    simple applications using Java.
+                </p>
+            </div>
+
+            <!-- NetBeans -->
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>NetBeans</h3>
+                <p>
+                    Using NetBeans IDE to write, test, and develop
+                    Java programming projects.
+                </p>
+            </div>
+
+            <!-- Problem Solving -->
+            <div class="skill-card">
+                <div class="skill-icon">🛠️</div>
+                <h3>Problem Solving</h3>
+                <p>
+                    Learning to identify coding errors, analyze
+                    problems, and find possible solutions.
+                </p>
+            </div>
+
+            <!-- Git and GitHub -->
+            <div class="skill-card">
+                <div class="skill-icon">📁</div>
+                <h3>Git and GitHub</h3>
+                <p>
+                    Learning how to manage project files,
+                    save changes, and upload code repositories.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Personal Skills Section -->
+    <section class="personal-skills-section">
+
+        <div class="skills-heading">
+            <h2>Personal Skills</h2>
+            <p>Personal qualities that help me grow as a student.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <!-- Communication -->
+            <div class="skill-card">
+                <div class="skill-icon">💬</div>
+                <h3>Communication</h3>
+                <p>
+                    I enjoy sharing ideas and communicating
+                    with other people.
+                </p>
+            </div>
+
+            <!-- Teamwork -->
+            <div class="skill-card">
+                <div class="skill-icon">🤝</div>
+                <h3>Teamwork</h3>
+                <p>
+                    I am willing to cooperate, listen, and
+                    work with others.
+                </p>
+            </div>
+
+            <!-- Creativity -->
+            <div class="skill-card">
+                <div class="skill-icon">✨</div>
+                <h3>Creativity</h3>
+                <p>
+                    I enjoy exploring new ideas and creating
+                    something meaningful.
+                </p>
+            </div>
+
+            <!-- Time Management -->
+            <div class="skill-card">
+                <div class="skill-icon">⏰</div>
+                <h3>Time Management</h3>
+                <p>
+                    I am learning to organize my activities
+                    and complete tasks on time.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Hobbies and Interests Section -->
+    <section class="interests-section">
+
+        <div class="skills-heading">
+            <h2>Hobbies & Interests</h2>
+            <p>Things I enjoy doing during my free time.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <!-- Sleeping -->
+            <div class="skill-card">
+                <div class="skill-icon">😴</div>
+                <h3>Sleeping</h3>
+                <p>
+                    One of my favorite activities when
+                    I have free time.
+                </p>
+            </div>
+
+            <!-- Playing with Cats -->
+            <div class="skill-card">
+                <div class="skill-icon">🐱</div>
+                <h3>Playing with Cats</h3>
+                <p>
+                    I enjoy spending time and playing
+                    with cats.
+                </p>
+            </div>
+
+            <!-- Listening to Music -->
+            <div class="skill-card">
+                <div class="skill-icon">🎵</div>
+                <h3>Listening to Music</h3>
+                <p>
+                    I enjoy listening to music whenever
+                    I want to relax.
+                </p>
+            </div>
+
+            <!-- Watching Movies -->
+            <div class="skill-card">
+                <div class="skill-icon">🎬</div>
+                <h3>Watching Movies</h3>
+                <p>
+                    I like watching movies for
+                    entertainment and relaxation.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Learning Message Section -->
+    <section class="skills-message">
+        <h2>Always Learning, Always Growing</h2>
 
         <p>
-            These are some of my personal and technical skills
-            that I have developed and continue to improve as an
-            Information Technology student.
+            I know that I still have many things to learn.
+            As an IT student, I believe that patience, practice,
+            and determination will help me improve my skills
+            and achieve my goals.
         </p>
 
-        <!-- Technical Skills -->
-        <h3>Technical Skills</h3>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>HTML</h3>
-                <p>Basic knowledge of creating and structuring web pages.</p>
-            </div>
-
-            <div class="card">
-                <h3>CSS</h3>
-                <p>Basic knowledge of designing and styling websites.</p>
-            </div>
-
-            <div class="card">
-                <h3>Java</h3>
-                <p>Learning programming concepts and developing simple programs using Java.</p>
-            </div>
-
-            <div class="card">
-                <h3>Problem Solving</h3>
-                <p>Learning how to identify problems and find possible solutions.</p>
-            </div>
-
-        </div>
-
-        <!-- Personal Skills -->
-        <h3>Personal Skills</h3>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Communication</h3>
-                <p>I enjoy communicating and sharing ideas with other people.</p>
-            </div>
-
-            <div class="card">
-                <h3>Teamwork</h3>
-                <p>I am willing to cooperate and work with others.</p>
-            </div>
-
-            <div class="card">
-                <h3>Creativity</h3>
-                <p>I enjoy exploring new ideas and trying new things.</p>
-            </div>
-
-            <div class="card">
-                <h3>Time Management</h3>
-                <p>I am learning how to organize my tasks and manage my time.</p>
-            </div>
-
-        </div>
-        
-
-        <!-- Other Interests -->
-        <h3>Other Skills and Interests</h3>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>Sleeping</h3>
-                <p>One of my favorite activities during my free time.</p>
-            </div>
-
-            <div class="card">
-                <h3>Playing with Cats</h3>
-                <p>I enjoy spending time with cats.</p>
-            </div>
-
-            <div class="card">
-                <h3>Listening to Music</h3>
-                <p>I enjoy listening to music during my free time.</p>
-            </div>
-
-            <div class="card">
-                <h3>Watching Movies</h3>
-                <p>I like watching movies for entertainment.</p>
-            </div>
-
-        </div>
-
+        <a href="projects.html" class="btn">Explore My Projects</a>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
+    <footer class="footer">
+        <p>&copy; 2026 Jenalyn L. Ojagan | My Personal Portfolio</p>
         <p>All Rights Reserved.</p>
     </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
 
 </body>
 </html>
